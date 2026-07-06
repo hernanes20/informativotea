@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="160" viewBox="0 0 600 160">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#cfd8dc" />
+      <stop offset="1" stop-color="#90a4ae" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="none" />
+  <g fill="url(#g)" font-family="Georgia, serif">
+    <text x="50%" y="55%" text-anchor="middle" font-size="36">WILLIAMS SILVA</text>
+    <text x="50%" y="78%" text-anchor="middle" font-size="14" fill="#b0bec5">Advogado</text>
+  </g>
+</svg>
